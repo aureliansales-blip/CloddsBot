@@ -8,6 +8,8 @@ services:
     environment:
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
       CLODDS_CONFIG_PATH: /data/clodds.json
+      HYPERLIQUID_PRIVATE_KEY: ${HYPERLIQUID_PRIVATE_KEY:-}
+      HYPERLIQUID_WALLET: ${HYPERLIQUID_WALLET:-}
     volumes:
       - clodds_data:/data
 
